@@ -1,0 +1,53 @@
+{
+ "lang": "en",
+ "voice": "en_US-hfc_female-medium",
+ "font": "/usr/share/fonts/truetype/noto/NotoSans-Bold.ttf",
+ "title": "Why can we see our breath in winter?",
+ "labels": {
+  "brand": "Knowledge Balloons",
+  "sub": "Subscribe!",
+  "india": "India",
+  "summer": "Summer",
+  "winter": "Winter",
+  "warm": "Warm",
+  "cold": "Cold"
+ },
+ "scenes": "stories/gubbu_winter.py",
+ "lines": [
+  [
+   "br_intro",
+   "gubbu",
+   "Hi friends! I am Gubbu. On cold winter mornings, why does our breath look like a little cloud?"
+  ],
+  [
+   "br_inside",
+   "gubbu",
+   "The air inside our body is warm, and it carries water vapour that we cannot see."
+  ],
+  [
+   "br_meet",
+   "gubbu",
+   "When we breathe out, this warm air meets the cold air outside."
+  ],
+  [
+   "br_drops",
+   "gubbu",
+   "The cold air cools it quickly, and the water vapour turns into tiny water droplets."
+  ],
+  [
+   "br_cloud",
+   "gubbu",
+   "Lots of these tiny droplets together look like a little white cloud!"
+  ],
+  [
+   "br_sky",
+   "gubbu",
+   "Clouds in the sky form in a similar way. Try it on the next cold morning!"
+  ],
+  [
+   "end",
+   "none",
+   "Subscribe to Knowledge Balloons for more fun facts!"
+  ]
+ ]
+}

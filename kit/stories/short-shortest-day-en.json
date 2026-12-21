@@ -1,0 +1,53 @@
+{
+ "lang": "en",
+ "voice": "en_US-hfc_female-medium",
+ "font": "/usr/share/fonts/truetype/noto/NotoSans-Bold.ttf",
+ "title": "Why is December's day so short?",
+ "labels": {
+  "brand": "Knowledge Balloons",
+  "sub": "Subscribe!",
+  "india": "India",
+  "summer": "Summer",
+  "winter": "Winter",
+  "warm": "Warm",
+  "cold": "Cold"
+ },
+ "scenes": "stories/gubbu_winter.py",
+ "lines": [
+  [
+   "sol_intro",
+   "gubbu",
+   "Hi friends! I am Gubbu. Have you noticed that it gets dark early in winter?"
+  ],
+  [
+   "sol_spin",
+   "gubbu",
+   "Our Earth spins like a top, but it is a little bit tilted."
+  ],
+  [
+   "sol_tilt",
+   "gubbu",
+   "Around December 21, the top half of the Earth, where India is, leans away from the Sun."
+  ],
+  [
+   "sol_lowsun",
+   "gubbu",
+   "So the Sun stays low in the sky, and shines on us for fewer hours."
+  ],
+  [
+   "sol_night",
+   "gubbu",
+   "That is why we get the shortest day of the year, and the longest night!"
+  ],
+  [
+   "sol_longer",
+   "gubbu",
+   "From now on, the days slowly get longer again. Yay!"
+  ],
+  [
+   "end",
+   "none",
+   "Subscribe to Knowledge Balloons for more fun facts!"
+  ]
+ ]
+}
