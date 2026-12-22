@@ -11,3 +11,10 @@ One line per video, so daily runs don't repeat a story or a Short topic.
 - Short (en): Why is December's day so short? (winter solstice) - videos/2026-12-21/short-shortest-day-en.mp4
 - Short (hi): सर्दी में साँस से बादल क्यों बनता है? (seeing breath in cold air) - videos/2026-12-21/short-breath-cloud-hi.mp4
 - Short (en): Why can we see our breath in winter? (seeing breath in cold air) - videos/2026-12-21/short-breath-cloud-en.mp4
+
+## 2026-12-22
+- Story (Tenali Raman): तेनालीराम और चोर (Tenali Raman and the Thieves) - videos/2026-12-22/tenali-aur-chor-hi.mp4
+- Short (hi): तारे टिमटिमाते क्यों हैं? (why stars twinkle) - videos/2026-12-22/short-stars-twinkle-hi.mp4
+- Short (en): Why do stars twinkle? - videos/2026-12-22/short-stars-twinkle-en.mp4
+- Short (hi): मधुमक्खी शहद कैसे बनाती है? (how bees make honey) - videos/2026-12-22/short-bees-honey-hi.mp4
+- Short (en): How do bees make honey? - videos/2026-12-22/short-bees-honey-en.mp4

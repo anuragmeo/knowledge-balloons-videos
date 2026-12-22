@@ -1,0 +1,55 @@
+{
+ "lang": "en",
+ "voice": "en_US-hfc_female-medium",
+ "font": "/usr/share/fonts/truetype/noto/NotoSans-Bold.ttf",
+ "title": "How do bees make honey?",
+ "labels": {
+  "brand": "Knowledge Balloons",
+  "sub": "Subscribe!",
+  "nectar": "Nectar",
+  "honey": "Honey"
+ },
+ "scenes": "stories/gubbu_stars_bees.py",
+ "lines": [
+  [
+   "bee_intro",
+   "gubbu",
+   "Hi friends! I am Gubbu. How do bees make sweet, yummy honey?"
+  ],
+  [
+   "bee_flower",
+   "gubbu",
+   "Bees fly from flower to flower, and sip a sweet juice called nectar."
+  ],
+  [
+   "bee_carry",
+   "gubbu",
+   "They carry it home to the hive in a special honey tummy."
+  ],
+  [
+   "bee_pass",
+   "gubbu",
+   "In the hive, bees pass the nectar from mouth to mouth, and it starts to change."
+  ],
+  [
+   "bee_cells",
+   "gubbu",
+   "Then they put it into tiny, six-sided rooms made of wax."
+  ],
+  [
+   "bee_fan",
+   "gubbu",
+   "They fan it with their wings. The water dries up, and it becomes thick honey!"
+  ],
+  [
+   "bee_thanks",
+   "gubbu",
+   "One bee makes only a tiny bit of honey in her whole life. Thank you, little bees!"
+  ],
+  [
+   "end",
+   "none",
+   "Subscribe to Knowledge Balloons for more fun facts!"
+  ]
+ ]
+}

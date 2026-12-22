@@ -1,0 +1,54 @@
+{
+ "lang": "en",
+ "voice": "en_US-hfc_female-medium",
+ "font": "/usr/share/fonts/truetype/noto/NotoSans-Bold.ttf",
+ "title": "Why do stars twinkle?",
+ "labels": {
+  "brand": "Knowledge Balloons",
+  "sub": "Subscribe!",
+  "air": "Air"
+ },
+ "scenes": "stories/gubbu_stars_bees.py",
+ "lines": [
+  [
+   "tw_intro",
+   "gubbu",
+   "Hi friends! I am Gubbu. Why do stars twinkle at night?"
+  ],
+  [
+   "tw_far",
+   "gubbu",
+   "Stars are huge, glowing balls of hot gas, and they are very, very far away."
+  ],
+  [
+   "tw_travel",
+   "gubbu",
+   "Their light travels straight through empty space to reach us."
+  ],
+  [
+   "tw_air",
+   "gubbu",
+   "But our Earth is wrapped in a blanket of air, and that air is always moving."
+  ],
+  [
+   "tw_bend",
+   "gubbu",
+   "The moving air bends the starlight a little, this way and that way."
+  ],
+  [
+   "tw_eye",
+   "gubbu",
+   "So the star looks brighter, then dimmer. We say it twinkles!"
+  ],
+  [
+   "tw_space",
+   "gubbu",
+   "In space there is no air, so astronauts see stars that do not twinkle!"
+  ],
+  [
+   "end",
+   "none",
+   "Subscribe to Knowledge Balloons for more fun facts!"
+  ]
+ ]
+}
