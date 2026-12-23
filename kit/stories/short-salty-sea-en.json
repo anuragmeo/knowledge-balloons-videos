@@ -1,0 +1,52 @@
+{
+ "lang": "en",
+ "voice": "en_US-hfc_female-medium",
+ "font": "/usr/share/fonts/truetype/noto/NotoSans-Bold.ttf",
+ "title": "Why is the sea salty?",
+ "labels": {
+  "brand": "Knowledge Balloons",
+  "sub": "Subscribe!",
+  "salt": "Salt",
+  "vapour": "Vapour",
+  "litre": "1 litre",
+  "gram": "35 grams"
+ },
+ "scenes": "stories/gubbu_rainbow_sea.py",
+ "lines": [
+  [
+   "sea_intro",
+   "gubbu",
+   "Hi friends! I am Gubbu. River water does not taste salty, so why is the sea so salty?"
+  ],
+  [
+   "sea_rain",
+   "gubbu",
+   "Rain falls on mountains and rocks, and slowly picks up tiny bits of salt."
+  ],
+  [
+   "sea_river",
+   "gubbu",
+   "Rivers carry this salt all the way to the sea."
+  ],
+  [
+   "sea_sun",
+   "gubbu",
+   "The Sun turns sea water into vapour that floats away, but the salt stays behind."
+  ],
+  [
+   "sea_time",
+   "gubbu",
+   "This has been going on for millions and millions of years, so the sea became salty!"
+  ],
+  [
+   "sea_litre",
+   "gubbu",
+   "One litre of sea water has about thirty-five grams of salt in it!"
+  ],
+  [
+   "end",
+   "none",
+   "Subscribe to Knowledge Balloons for more fun facts!"
+  ]
+ ]
+}

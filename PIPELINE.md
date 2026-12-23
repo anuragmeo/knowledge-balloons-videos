@@ -23,6 +23,9 @@ Everything needed to make a story or Short from scratch on a fresh Linux machine
 4. `python kit/render.py kit/stories/<name>.json out.mp4 /tmp/aud` (add `--short` for a 9:16 Short).
    Check a few stills first: `KB_FRAMES=30,600 python kit/render.py ...` writes PNGs.
 
+5. Faster, several videos at once: put narration in `/tmp/w/<name>/`, then `python kit/render_fast.py /tmp/out /tmp/w name1 name2 ...`
+   (300-frame chunks on every core; names starting `short-` render 9:16; about 8 min for 1 story + 4 Shorts on 4 cores).
+
 Voices in `voices/`: Hindi `hi_IN-priyamvada-medium`, English `en_US-hfc_female-medium` (also `en_US-amy-medium`).
 Speed: about 20 min for a 2.5-minute story, 5 min for a 30 s Short on 4 cores.
 

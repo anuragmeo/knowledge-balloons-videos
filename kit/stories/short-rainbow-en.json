@@ -1,0 +1,51 @@
+{
+ "lang": "en",
+ "voice": "en_US-hfc_female-medium",
+ "font": "/usr/share/fonts/truetype/noto/NotoSans-Bold.ttf",
+ "title": "How do rainbows form?",
+ "labels": {
+  "brand": "Knowledge Balloons",
+  "sub": "Subscribe!",
+  "seven": "7 colours",
+  "sun": "Sun",
+  "rain": "Rain"
+ },
+ "scenes": "stories/gubbu_rainbow_sea.py",
+ "lines": [
+  [
+   "rb_intro",
+   "gubbu",
+   "Hi friends! I am Gubbu. After the rain, how does a rainbow appear in the sky?"
+  ],
+  [
+   "rb_white",
+   "gubbu",
+   "Sunlight looks white, but many colours are hiding inside it!"
+  ],
+  [
+   "rb_drops",
+   "gubbu",
+   "After the rain, there are tiny drops of water in the air."
+  ],
+  [
+   "rb_bend",
+   "gubbu",
+   "When light goes into a drop, it bends, and spreads out into different colours."
+  ],
+  [
+   "rb_many",
+   "gubbu",
+   "Millions of drops do this together, and we see a big, bright rainbow!"
+  ],
+  [
+   "rb_find",
+   "gubbu",
+   "To spot a rainbow, keep the Sun behind you and the rain in front of you."
+  ],
+  [
+   "end",
+   "none",
+   "Subscribe to Knowledge Balloons for more fun facts!"
+  ]
+ ]
+}

@@ -18,3 +18,10 @@ One line per video, so daily runs don't repeat a story or a Short topic.
 - Short (en): Why do stars twinkle? - videos/2026-12-22/short-stars-twinkle-en.mp4
 - Short (hi): मधुमक्खी शहद कैसे बनाती है? (how bees make honey) - videos/2026-12-22/short-bees-honey-hi.mp4
 - Short (en): How do bees make honey? - videos/2026-12-22/short-bees-honey-en.mp4
+
+## 2026-12-23
+- Story (Jataka): नंदी विशाल और मीठे बोल (Nandi Vishal and the Kind Words) - videos/2026-12-23/nandi-vishal-hi.mp4
+- Short (hi): इंद्रधनुष कैसे बनता है? (how rainbows form) - videos/2026-12-23/short-rainbow-hi.mp4
+- Short (en): How do rainbows form? - videos/2026-12-23/short-rainbow-en.mp4
+- Short (hi): समुद्र का पानी खारा क्यों होता है? (why the sea is salty) - videos/2026-12-23/short-salty-sea-hi.mp4
+- Short (en): Why is the sea salty? - videos/2026-12-23/short-salty-sea-en.mp4

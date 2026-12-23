@@ -9,6 +9,7 @@
 # The scenes file defines draw(c, scene, t, lt, d, speaker, k, R) and draws on a 1920x1080 canvas.
 # In --short mode a 1080-wide window of that canvas (centred on focus_x, default 960) is shown
 # in the middle of a tall frame, over a blurred copy, with the title on top and captions below.
+# KB_RANGE=300,600 renders only frames 300..599 to a silent mp4 (used by render_fast.py).
 # KB_FRAMES=30,400 renders only those frames as PNGs (out.mp4_00030.png) for quick checks.
 import sys, os, json, wave, subprocess, importlib.util
 import numpy as np
@@ -56,14 +57,19 @@ def short_overlay(c, k):
     im, h = K.textimg(lines[k][2], 54, (1, 1, 1), OW - 180); c.set_source_surface(im, (OW - W) / 2, 1670 - h / 2); c.paint()
 
 want = set(int(v) for v in os.environ["KB_FRAMES"].split(",")) if os.environ.get("KB_FRAMES") else None
+rng = tuple(int(v) for v in os.environ["KB_RANGE"].split(",")) if os.environ.get("KB_RANGE") else None
 ff = None
-if not want:
+if rng:
+    ff = subprocess.Popen(["ffmpeg", "-loglevel", "error", "-y", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{OW}x{OH}", "-r", str(FPS), "-i", "-",
+                           "-c:v", "libx264", "-preset", "veryfast", "-crf", "21", "-pix_fmt", "yuv420p", OUT], stdin=subprocess.PIPE)
+elif not want:
     ff = subprocess.Popen(["ffmpeg", "-loglevel", "error", "-y", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{OW}x{OH}", "-r", str(FPS), "-i", "-",
                            "-i", f"{AUD}/voice.wav", "-c:v", "libx264", "-preset", "veryfast", "-crf", "21", "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "160k",
                            "-shortest", OUT], stdin=subprocess.PIPE)
 focus_prev = 960.0
 for f in range(int(TOTAL * FPS)):
     if want and f not in want: continue
+    if rng and not rng[0] <= f < rng[1]: continue
     t = f / FPS
     k = max(i for i in range(len(starts)) if starts[i] <= t); lt = t - starts[k]; scene, speaker = lines[k][0], lines[k][1]
     R.tk = (lambda who, k=k, lt=lt, speaker=speaker: float(env[k][min(int(lt * FPS), len(env[k]) - 1)]) if speaker == who and lt * FPS < len(env[k]) else 0.0)
