@@ -25,3 +25,10 @@ One line per video, so daily runs don't repeat a story or a Short topic.
 - Short (en): How do rainbows form? - videos/2026-12-23/short-rainbow-en.mp4
 - Short (hi): समुद्र का पानी खारा क्यों होता है? (why the sea is salty) - videos/2026-12-23/short-salty-sea-hi.mp4
 - Short (en): Why is the sea salty? - videos/2026-12-23/short-salty-sea-en.mp4
+
+## 2026-12-24
+- Story (Hitopadesha): हाथी और खरगोश - चाँद की झील (The Elephants and the Rabbits) - videos/2026-12-24/haathi-aur-khargosh-hi.mp4
+- Short (hi): आसमान नीला क्यों होता है? (why the sky is blue) - videos/2026-12-24/short-blue-sky-hi.mp4
+- Short (en): Why is the sky blue? - videos/2026-12-24/short-blue-sky-en.mp4
+- Short (hi): स्नोफ्लेक कैसे बनता है? (how snowflakes are made) - videos/2026-12-24/short-snowflake-hi.mp4
+- Short (en): How are snowflakes made? - videos/2026-12-24/short-snowflake-en.mp4

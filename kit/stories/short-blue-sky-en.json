@@ -1,0 +1,55 @@
+{
+ "lang": "en",
+ "voice": "en_US-hfc_female-medium",
+ "font": "/usr/share/fonts/truetype/noto/NotoSans-Bold.ttf",
+ "title": "Why is the sky blue?",
+ "labels": {
+  "brand": "Knowledge Balloons",
+  "sub": "Subscribe!",
+  "air": "Air",
+  "noair": "No air here!"
+ },
+ "scenes": "stories/gubbu_sky_snow.py",
+ "lines": [
+  [
+   "sky_intro",
+   "gubbu",
+   "Hi friends! I am Gubbu. Tell me, why is the sky blue?"
+  ],
+  [
+   "sky_white",
+   "gubbu",
+   "Sunlight looks white, but it is made of many colours."
+  ],
+  [
+   "sky_air",
+   "gubbu",
+   "And the air is full of tiny, tiny particles that we cannot see."
+  ],
+  [
+   "sky_scatter",
+   "gubbu",
+   "Blue light bumps into them and scatters all around, much more than red light."
+  ],
+  [
+   "sky_blue",
+   "gubbu",
+   "So blue light reaches us from every side, and the sky looks blue!"
+  ],
+  [
+   "sky_sunset",
+   "gubbu",
+   "At sunset, light passes through much more air, so we see red and orange."
+  ],
+  [
+   "sky_moon",
+   "gubbu",
+   "The Moon has no air, so its sky looks black, even in the daytime!"
+  ],
+  [
+   "end",
+   "none",
+   "Subscribe to Knowledge Balloons for more fun facts!"
+  ]
+ ]
+}

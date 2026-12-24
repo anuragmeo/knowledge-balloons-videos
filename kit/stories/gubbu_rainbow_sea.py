@@ -35,7 +35,7 @@ def drop(c, x, y, r, t, face=True, a=1.0):
     g = cairo.RadialGradient(x - r * .3, y - r * .3, r * .1, x, y, r * 1.3); g.add_color_stop_rgba(0, *hx("#d6f4ff"), a); g.add_color_stop_rgba(1, *hx("#2f9aff"), a); c.set_source(g); c.fill_preserve(); c.set_source_rgba(1, 1, 1, .85 * a); c.set_line_width(max(2, r * .06)); c.stroke()
     col(c, "#ffffff", .8 * a); ell(c, x - r * .45, y - r * .3, r * .12, r * .24); c.fill()
     if face:
-        for sg in (-1, 1): eye(c, x + sg * r * .32, y, r / 62, 0, (int(t * 10 + x) % 41) in (0, 1), iris="#2a4aa8")
+        for sg in (-1, 1): eye(c, x + sg * r * .36, y, r / 78, 0, (int(t * 10 + x) % 41) in (0, 1), iris="#2a4aa8")
         c.set_source_rgb(*hx("#1a3a8a")); c.set_line_width(r * .07); c.arc(x, y + r * .3, r * .22, .4, math.pi - .4); c.stroke()
 
 def crystal(c, x, y, r, t, face=False, k=0):

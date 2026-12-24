@@ -1,0 +1,57 @@
+{
+ "lang": "en",
+ "voice": "en_US-hfc_female-medium",
+ "font": "/usr/share/fonts/truetype/noto/NotoSans-Bold.ttf",
+ "title": "How are snowflakes made?",
+ "labels": {
+  "brand": "Knowledge Balloons",
+  "sub": "Subscribe!",
+  "vapour": "Water vapour",
+  "dust": "Specks of dust",
+  "six": "corners",
+  "himalaya": "Himalayas"
+ },
+ "scenes": "stories/gubbu_sky_snow.py",
+ "lines": [
+  [
+   "sf_intro",
+   "gubbu",
+   "Hi friends! I am Gubbu. How are these pretty snowflakes made?"
+  ],
+  [
+   "sf_cloud",
+   "gubbu",
+   "High up in cold clouds, there is water vapour, and tiny specks of dust."
+  ],
+  [
+   "sf_dust",
+   "gubbu",
+   "When it is very cold, water freezes onto a speck of dust, and makes a tiny ice crystal."
+  ],
+  [
+   "sf_hex",
+   "gubbu",
+   "As water freezes, its tiny particles join in a shape with six corners."
+  ],
+  [
+   "sf_grow",
+   "gubbu",
+   "As the crystal falls, more vapour freezes onto it, and six pretty arms grow!"
+  ],
+  [
+   "sf_unique",
+   "gubbu",
+   "Every snowflake takes its own path, so each one gets its own special look."
+  ],
+  [
+   "sf_land",
+   "gubbu",
+   "In India, snow like this falls on the Himalaya mountains in winter!"
+  ],
+  [
+   "end_snow",
+   "none",
+   "Subscribe to Knowledge Balloons for more fun facts!"
+  ]
+ ]
+}
