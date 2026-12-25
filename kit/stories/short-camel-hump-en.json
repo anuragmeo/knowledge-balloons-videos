@@ -1,0 +1,57 @@
+{
+ "lang": "en",
+ "voice": "en_US-hfc_female-medium",
+ "font": "/usr/share/fonts/truetype/noto/NotoSans-Bold.ttf",
+ "title": "Why do camels have humps?",
+ "labels": {
+  "brand": "Knowledge Balloons",
+  "sub": "Subscribe!",
+  "water": "Water?",
+  "fat": "Fat!",
+  "energy": "Energy!",
+  "litres": "# litres"
+ },
+ "scenes": "stories/gubbu_fog_camel.py",
+ "lines": [
+  [
+   "cam_intro",
+   "gubbu",
+   "Hi friends! I am Gubbu. Why does a camel have a hump on its back?"
+  ],
+  [
+   "cam_fat",
+   "gubbu",
+   "Is it full of water? No! The hump stores fat."
+  ],
+  [
+   "cam_energy",
+   "gubbu",
+   "When there is no food in the desert, this fat gives the camel energy."
+  ],
+  [
+   "cam_shrink",
+   "gubbu",
+   "As the fat gets used up, the hump shrinks. When the camel eats well, it grows again!"
+  ],
+  [
+   "cam_drink",
+   "gubbu",
+   "And a thirsty camel can drink about one hundred litres of water in one go!"
+  ],
+  [
+   "cam_sand",
+   "gubbu",
+   "Long eyelashes keep sand out of its eyes, and wide feet do not sink in the sand."
+  ],
+  [
+   "cam_ship",
+   "gubbu",
+   "That is why the camel is called the ship of the desert!"
+  ],
+  [
+   "end",
+   "none",
+   "Subscribe to Knowledge Balloons for more fun facts!"
+  ]
+ ]
+}

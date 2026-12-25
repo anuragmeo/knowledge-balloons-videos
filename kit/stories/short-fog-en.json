@@ -1,0 +1,57 @@
+{
+ "lang": "en",
+ "voice": "en_US-hfc_female-medium",
+ "font": "/usr/share/fonts/truetype/noto/NotoSans-Bold.ttf",
+ "title": "How is fog made?",
+ "labels": {
+  "brand": "Knowledge Balloons",
+  "sub": "Subscribe!",
+  "vapour": "Water vapour",
+  "cool": "Cold air",
+  "drops": "Tiny water drops",
+  "cloud": "A cloud down low!"
+ },
+ "scenes": "stories/gubbu_fog_camel.py",
+ "lines": [
+  [
+   "fog_intro",
+   "gubbu",
+   "Hi friends! I am Gubbu. Where does this white winter fog come from?"
+  ],
+  [
+   "fog_vapour",
+   "gubbu",
+   "The air around us has water vapour in it, but we cannot see it."
+  ],
+  [
+   "fog_night",
+   "gubbu",
+   "On a long winter night, the ground gets cold, and so does the air near it."
+  ],
+  [
+   "fog_drops",
+   "gubbu",
+   "In the cold air, the vapour turns into tiny, tiny drops of water."
+  ],
+  [
+   "fog_float",
+   "gubbu",
+   "These drops are so small that they float in the air. That is fog!"
+  ],
+  [
+   "fog_cloud",
+   "gubbu",
+   "So fog is really a cloud that touches the ground!"
+  ],
+  [
+   "fog_sun",
+   "gubbu",
+   "Then sunshine warms the air, the drops turn back into vapour, and the fog is gone!"
+  ],
+  [
+   "end",
+   "none",
+   "Subscribe to Knowledge Balloons for more fun facts!"
+  ]
+ ]
+}

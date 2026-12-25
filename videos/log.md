@@ -32,3 +32,10 @@ One line per video, so daily runs don't repeat a story or a Short topic.
 - Short (en): Why is the sky blue? - videos/2026-12-24/short-blue-sky-en.mp4
 - Short (hi): स्नोफ्लेक कैसे बनता है? (how snowflakes are made) - videos/2026-12-24/short-snowflake-hi.mp4
 - Short (en): How are snowflakes made? - videos/2026-12-24/short-snowflake-en.mp4
+
+## 2026-12-25
+- Story (Akbar-Birbal): बीरबल और कुएँ का पानी (Birbal and the Well Water) - videos/2026-12-25/birbal-kuan-hi.mp4
+- Short (hi): कोहरा कैसे बनता है? (how fog forms) - videos/2026-12-25/short-fog-hi.mp4
+- Short (en): How is fog made? - videos/2026-12-25/short-fog-en.mp4
+- Short (hi): ऊँट का कूबड़ क्यों होता है? (why camels have humps) - videos/2026-12-25/short-camel-hump-hi.mp4
+- Short (en): Why do camels have humps? - videos/2026-12-25/short-camel-hump-en.mp4
