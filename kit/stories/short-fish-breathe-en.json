@@ -1,0 +1,51 @@
+{
+ "lang": "en",
+ "voice": "en_US-hfc_female-medium",
+ "font": "/usr/share/fonts/truetype/noto/NotoSans-Bold.ttf",
+ "title": "How do fish breathe underwater?",
+ "labels": {
+  "brand": "Knowledge Balloons",
+  "sub": "Subscribe!",
+  "lungs": "Lungs",
+  "gills": "Gills",
+  "oxy": "Oxygen"
+ },
+ "scenes": "stories/gubbu_fish_birds.py",
+ "lines": [
+  [
+   "fs_intro",
+   "gubbu",
+   "Hi friends! I am Gubbu. How do fish breathe under the water?"
+  ],
+  [
+   "fs_lungs",
+   "gubbu",
+   "We breathe with our lungs. But fish have something special, called gills!"
+  ],
+  [
+   "fs_mix",
+   "gubbu",
+   "Just like air, water has oxygen mixed in it. We just cannot see it."
+  ],
+  [
+   "fs_gulp",
+   "gubbu",
+   "A fish takes water in through its mouth, and sends it to its gills."
+  ],
+  [
+   "fs_gill",
+   "gubbu",
+   "The gills take the oxygen out of the water, and then the water flows out!"
+  ],
+  [
+   "fs_dolphin",
+   "gubbu",
+   "But a dolphin is not a fish! It comes up to the top to breathe air."
+  ],
+  [
+   "end",
+   "none",
+   "Subscribe to Knowledge Balloons for more fun facts!"
+  ]
+ ]
+}

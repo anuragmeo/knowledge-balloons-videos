@@ -1,0 +1,51 @@
+{
+ "lang": "en",
+ "voice": "en_US-hfc_female-medium",
+ "font": "/usr/share/fonts/truetype/noto/NotoSans-Bold.ttf",
+ "title": "Why do birds fly away in winter?",
+ "labels": {
+  "brand": "Knowledge Balloons",
+  "sub": "Subscribe!",
+  "mig": "Migration",
+  "him": "Himalayas",
+  "home": "Back home!"
+ },
+ "scenes": "stories/gubbu_fish_birds.py",
+ "lines": [
+  [
+   "bd_intro",
+   "gubbu",
+   "Hi friends! I am Gubbu. In winter, new birds visit our lakes. Where do they come from?"
+  ],
+  [
+   "bd_cold",
+   "gubbu",
+   "Far in the north, winter is very cold. Lakes freeze, and food is hard to find."
+  ],
+  [
+   "bd_fly",
+   "gubbu",
+   "So birds fly thousands of kilometres to warmer places. This is called migration!"
+  ],
+  [
+   "bd_him",
+   "gubbu",
+   "Some geese even cross the mighty Himalayas to reach India!"
+  ],
+  [
+   "bd_way",
+   "gubbu",
+   "The Sun, the stars, and Earth's magnetism help them find the way."
+  ],
+  [
+   "bd_home",
+   "gubbu",
+   "And when summer comes, they fly all the way back home!"
+  ],
+  [
+   "end",
+   "none",
+   "Subscribe to Knowledge Balloons for more fun facts!"
+  ]
+ ]
+}

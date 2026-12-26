@@ -39,3 +39,10 @@ One line per video, so daily runs don't repeat a story or a Short topic.
 - Short (en): How is fog made? - videos/2026-12-25/short-fog-en.mp4
 - Short (hi): ऊँट का कूबड़ क्यों होता है? (why camels have humps) - videos/2026-12-25/short-camel-hump-hi.mp4
 - Short (en): Why do camels have humps? - videos/2026-12-25/short-camel-hump-en.mp4
+
+## 2026-12-26
+- Story (Panchatantra): बंदर और मगरमच्छ - समझदार चीकू (The Monkey and the Crocodile) - videos/2026-12-26/bandar-magarmachh-hi.mp4
+- Short (hi): मछली पानी में साँस कैसे लेती है? (how fish breathe, gills) - videos/2026-12-26/short-fish-breathe-hi.mp4
+- Short (en): How do fish breathe underwater? - videos/2026-12-26/short-fish-breathe-en.mp4
+- Short (hi): सर्दी में पक्षी दूर क्यों उड़ते हैं? (bird migration) - videos/2026-12-26/short-birds-migrate-hi.mp4
+- Short (en): Why do birds fly away in winter? - videos/2026-12-26/short-birds-migrate-en.mp4
