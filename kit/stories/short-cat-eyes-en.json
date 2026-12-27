@@ -1,0 +1,53 @@
+{
+ "lang": "en",
+ "voice": "en_US-hfc_female-medium",
+ "font": "/usr/share/fonts/truetype/noto/NotoSans-Bold.ttf",
+ "title": "Why do cats' eyes glow at night?",
+ "labels": {
+  "brand": "Knowledge Balloons",
+  "sub": "Subscribe!",
+  "mirror": "Shiny layer",
+  "light": "Light",
+  "none": "No light, no glow!",
+  "cow": "Cow",
+  "dog": "Dog"
+ },
+ "scenes": "stories/gubbu_ice_cat.py",
+ "lines": [
+  [
+   "ct_intro",
+   "gubbu",
+   "Hi friends! I am Gubbu. Why do a cat's eyes glow at night?"
+  ],
+  [
+   "ct_inside",
+   "gubbu",
+   "At the back of a cat's eye, there is a shiny layer, just like a mirror!"
+  ],
+  [
+   "ct_ray",
+   "gubbu",
+   "When light goes into the eye, this layer sends it back out. And the eyes shine!"
+  ],
+  [
+   "ct_see",
+   "gubbu",
+   "This shiny layer also helps cats see well when there is only a little light."
+  ],
+  [
+   "ct_dark",
+   "gubbu",
+   "But their eyes are not light bulbs! When it is fully dark, they do not glow."
+  ],
+  [
+   "ct_friends",
+   "gubbu",
+   "Cows and dogs have this shiny layer in their eyes too!"
+  ],
+  [
+   "end",
+   "none",
+   "Subscribe to Knowledge Balloons for more fun facts!"
+  ]
+ ]
+}

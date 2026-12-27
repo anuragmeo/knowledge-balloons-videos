@@ -15,11 +15,11 @@ def lbl(c, s, x, y, size=58, rgbf=(1, .9, .3), maxw=900):
 def _pos(x, y, s, t, bob):
     yb = y - 75 + (math.sin(t * 2.2 + x) * 5 if bob else 0); return yb, yb - 305 * s
 
-def tenali(c, x, y, s, t, talk=0.0, mood="smile", face=1, wave=False, bob=True):
+def tenali(c, x, y, s, t, talk=0.0, mood="smile", face=1, wave=False, bob=True, arms=True):
     yb, hy = _pos(x, y, s, t, bob)
     # hair knot at the back of the head
     col(c, "#22130c"); ell(c, x - face * 38 * s, hy - 84 * s, 24 * s, 20 * s); c.fill()
-    person(c, x, y, s, "tenali", t, talk=talk, mood=mood, face=face, wave_arm=wave, bob=bob)
+    person(c, x, y, s, "tenali", t, talk=talk, mood=mood, face=face, wave_arm=wave, bob=bob, arms=arms)
     # hair cap
     c.move_to(x - 74 * s, hy - 14 * s); c.curve_to(x - 82 * s, hy - 104 * s, x + 82 * s, hy - 104 * s, x + 74 * s, hy - 14 * s)
     c.curve_to(x + 58 * s, hy - 62 * s, x - 58 * s, hy - 62 * s, x - 74 * s, hy - 14 * s); c.close_path()

@@ -1,0 +1,51 @@
+{
+ "lang": "en",
+ "voice": "en_US-hfc_female-medium",
+ "font": "/usr/share/fonts/truetype/noto/NotoSans-Bold.ttf",
+ "title": "Why does ice float on water?",
+ "labels": {
+  "brand": "Knowledge Balloons",
+  "sub": "Subscribe!",
+  "water": "Water",
+  "ice": "Ice",
+  "safe": "Fish stay safe!"
+ },
+ "scenes": "stories/gubbu_ice_cat.py",
+ "lines": [
+  [
+   "ic_intro",
+   "gubbu",
+   "Hi friends! I am Gubbu. Why does ice float, and not sink?"
+  ],
+  [
+   "ic_dance",
+   "gubbu",
+   "Water is made of very tiny bits. They stay close together and keep moving."
+  ],
+  [
+   "ic_grid",
+   "gubbu",
+   "But when water freezes, they move a little apart and make a pretty pattern."
+  ],
+  [
+   "ic_light",
+   "gubbu",
+   "So ice takes up more space. It is lighter than the same size of water!"
+  ],
+  [
+   "ic_berg",
+   "gubbu",
+   "Even giant icebergs float in the sea! Most of the ice hides under the water."
+  ],
+  [
+   "ic_lake",
+   "gubbu",
+   "On a lake, the ice stays on top, and the fish swim safely below!"
+  ],
+  [
+   "end",
+   "none",
+   "Subscribe to Knowledge Balloons for more fun facts!"
+  ]
+ ]
+}

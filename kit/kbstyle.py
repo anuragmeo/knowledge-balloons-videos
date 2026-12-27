@@ -299,7 +299,7 @@ def eye(c, ex, ey, s, look, blink, iris="#5a3418"):
     col(c, "#ffffff"); c.arc(ix - 5 * s, ey - 6 * s, 5.5 * s, 0, TAU); c.fill(); c.arc(ix + 4 * s, ey + 7 * s, 2 * s, 0, TAU); c.fill()
     c.set_source_rgb(.2, .1, .1); c.set_line_width(5 * s); c.arc(ex, ey + 3 * s, 22 * s, math.pi * 1.15, math.pi * 1.85); c.stroke()
 
-def person(c, x, y, s, kind, t, talk=0.0, mood="smile", bob=True, face=1, wave_arm=False, lift=True):
+def person(c, x, y, s, kind, t, talk=0.0, mood="smile", bob=True, face=1, wave_arm=False, lift=True, arms=True):
     if lift: y -= 75
     yb = y + (math.sin(t * 2.2 + x) * 5 if bob else 0)
     robe = ROBES[kind]
@@ -322,8 +322,8 @@ def person(c, x, y, s, kind, t, talk=0.0, mood="smile", bob=True, face=1, wave_a
     if kind == "beggar":
         for px, py, cc in ((-40, -80, "#8a5a8a"), (35, -150, "#5a8aa8"), (-10, -40, "#a8865a")):
             col(c, cc); c.save(); c.translate(x + px * s, yb + py * s); c.rotate(0.2); c.rectangle(0, 0, 28 * s, 24 * s); c.restore(); c.fill()
-    # arms
-    for sg in (-1, 1):
+    # arms (arms=False leaves them out, so a scene can draw its own)
+    for sg in ((-1, 1) if arms else ()):
         raised = wave_arm and sg == face or (talk > 0.05 and sg == face)
         ang = (-1.1 - 0.25 * math.sin(t * 6)) if raised else 0.25
         c.save(); c.translate(x + sg * 70 * s, yb - 190 * s); c.rotate(sg * ang if sg > 0 else -ang)

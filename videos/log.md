@@ -46,3 +46,10 @@ One line per video, so daily runs don't repeat a story or a Short topic.
 - Short (en): How do fish breathe underwater? - videos/2026-12-26/short-fish-breathe-en.mp4
 - Short (hi): सर्दी में पक्षी दूर क्यों उड़ते हैं? (bird migration) - videos/2026-12-26/short-birds-migrate-hi.mp4
 - Short (en): Why do birds fly away in winter? - videos/2026-12-26/short-birds-migrate-en.mp4
+
+## 2026-12-27
+- Story (Tenali Raman): तेनालीराम और मटका (Tenali Raman and the Painted Pot) - videos/2026-12-27/tenali-matka-hi.mp4
+- Short (hi): बर्फ़ पानी पर क्यों तैरती है? (why ice floats) - videos/2026-12-27/short-ice-floats-hi.mp4
+- Short (en): Why does ice float on water? - videos/2026-12-27/short-ice-floats-en.mp4
+- Short (hi): बिल्ली की आँखें क्यों चमकती हैं? (why cats' eyes glow) - videos/2026-12-27/short-cat-eyes-hi.mp4
+- Short (en): Why do cats' eyes glow at night? - videos/2026-12-27/short-cat-eyes-en.mp4
