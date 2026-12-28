@@ -53,3 +53,10 @@ One line per video, so daily runs don't repeat a story or a Short topic.
 - Short (en): Why does ice float on water? - videos/2026-12-27/short-ice-floats-en.mp4
 - Short (hi): बिल्ली की आँखें क्यों चमकती हैं? (why cats' eyes glow) - videos/2026-12-27/short-cat-eyes-hi.mp4
 - Short (en): Why do cats' eyes glow at night? - videos/2026-12-27/short-cat-eyes-en.mp4
+
+## 2026-12-28
+- Story (Jataka): डरपोक खरगोश - क्या आसमान गिर रहा है? (The Timid Rabbit and the Falling Sky) - videos/2026-12-28/darpok-khargosh-hi.mp4
+- Short (hi): इल्ली तितली कैसे बनती है? (caterpillar to butterfly) - videos/2026-12-28/short-butterfly-hi.mp4
+- Short (en): How does a caterpillar become a butterfly? - videos/2026-12-28/short-butterfly-en.mp4
+- Short (hi): परछाई छोटी-बड़ी क्यों होती है? (why shadows change length) - videos/2026-12-28/short-shadow-hi.mp4
+- Short (en): Why does my shadow grow and shrink? - videos/2026-12-28/short-shadow-en.mp4

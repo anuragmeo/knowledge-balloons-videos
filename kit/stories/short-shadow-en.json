@@ -1,0 +1,53 @@
+{
+ "lang": "en",
+ "voice": "en_US-hfc_female-medium",
+ "font": "/usr/share/fonts/truetype/noto/NotoSans-Bold.ttf",
+ "title": "Why does my shadow grow and shrink?",
+ "labels": {
+  "brand": "Knowledge Balloons",
+  "sub": "Subscribe!",
+  "light": "Light",
+  "shadow": "Shadow",
+  "morning": "Morning",
+  "noon": "Noon",
+  "evening": "Evening"
+ },
+ "scenes": "stories/gubbu_butterfly_shadow.py",
+ "lines": [
+  [
+   "sh_intro",
+   "gubbu",
+   "Hi friends! I am Gubbu. Why is a shadow sometimes long, and sometimes short?"
+  ],
+  [
+   "sh_block",
+   "gubbu",
+   "Light travels in straight lines. When something blocks it, a shadow appears behind."
+  ],
+  [
+   "sh_morning",
+   "gubbu",
+   "In the morning the sun is low, so your shadow is very long."
+  ],
+  [
+   "sh_noon",
+   "gubbu",
+   "At noon the sun is high up, so your shadow becomes short."
+  ],
+  [
+   "sh_evening",
+   "gubbu",
+   "In the evening the sun is low again. Your shadow gets long on the other side!"
+  ],
+  [
+   "sh_wall",
+   "gubbu",
+   "Shine a torch on a wall, and make a rabbit shadow with your hands!"
+  ],
+  [
+   "end",
+   "none",
+   "Subscribe to Knowledge Balloons for more fun facts!"
+  ]
+ ]
+}

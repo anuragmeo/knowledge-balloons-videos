@@ -1,0 +1,51 @@
+{
+ "lang": "en",
+ "voice": "en_US-hfc_female-medium",
+ "font": "/usr/share/fonts/truetype/noto/NotoSans-Bold.ttf",
+ "title": "How does a caterpillar become a butterfly?",
+ "labels": {
+  "brand": "Knowledge Balloons",
+  "sub": "Subscribe!",
+  "egg": "Egg",
+  "case": "Chrysalis",
+  "wings": "New wings!"
+ },
+ "scenes": "stories/gubbu_butterfly_shadow.py",
+ "lines": [
+  [
+   "bf_intro",
+   "gubbu",
+   "Hi friends! I am Gubbu. How does a caterpillar become a butterfly?"
+  ],
+  [
+   "bf_egg",
+   "gubbu",
+   "A butterfly lays a tiny egg on a leaf. Out comes a little caterpillar!"
+  ],
+  [
+   "bf_eat",
+   "gubbu",
+   "The caterpillar munches lots of leaves, and grows bigger and bigger."
+  ],
+  [
+   "bf_case",
+   "gubbu",
+   "Then it hangs from a twig, inside a hard case. This is called a chrysalis."
+  ],
+  [
+   "bf_inside",
+   "gubbu",
+   "Inside, its body slowly changes, and beautiful wings grow!"
+  ],
+  [
+   "bf_fly",
+   "gubbu",
+   "Then the case opens! The butterfly dries its wet wings, and flies away!"
+  ],
+  [
+   "end",
+   "none",
+   "Subscribe to Knowledge Balloons for more fun facts!"
+  ]
+ ]
+}
