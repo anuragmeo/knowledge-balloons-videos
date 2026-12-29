@@ -60,3 +60,10 @@ One line per video, so daily runs don't repeat a story or a Short topic.
 - Short (en): How does a caterpillar become a butterfly? - videos/2026-12-28/short-butterfly-en.mp4
 - Short (hi): परछाई छोटी-बड़ी क्यों होती है? (why shadows change length) - videos/2026-12-28/short-shadow-hi.mp4
 - Short (en): Why does my shadow grow and shrink? - videos/2026-12-28/short-shadow-en.mp4
+
+## 2026-12-29
+- Story (Hitopadesha): नीला सियार - जंगल का नकली राजा (The Blue Jackal) - videos/2026-12-29/neela-siyar-hi.mp4
+- Short (hi): नया साल क्यों आता है? (why a new year comes, Earth goes round the Sun) - videos/2026-12-29/short-new-year-hi.mp4
+- Short (en): Why do we get a New Year? - videos/2026-12-29/short-new-year-en.mp4
+- Short (hi): जुगनू क्यों चमकते हैं? (why fireflies glow) - videos/2026-12-29/short-firefly-hi.mp4
+- Short (en): Why do fireflies glow? - videos/2026-12-29/short-firefly-en.mp4

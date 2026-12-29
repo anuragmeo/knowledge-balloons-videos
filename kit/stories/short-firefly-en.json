@@ -1,0 +1,54 @@
+{
+ "lang": "en",
+ "voice": "en_US-hfc_female-medium",
+ "font": "/usr/share/fonts/truetype/noto/NotoSans-Bold.ttf",
+ "title": "Why do fireflies glow?",
+ "labels": {
+  "brand": "Knowledge Balloons",
+  "sub": "Subscribe!",
+  "tummy": "Light in the tummy!",
+  "special": "Special stuff",
+  "oxygen": "Oxygen",
+  "hot": "Hot",
+  "cool": "Cool",
+  "hi": "I am here!"
+ },
+ "scenes": "stories/gubbu_year_firefly.py",
+ "lines": [
+  [
+   "ff_intro",
+   "gubbu",
+   "Hi friends! I am Gubbu. How do fireflies shine in the dark?"
+  ],
+  [
+   "ff_meet",
+   "gubbu",
+   "A firefly is a little beetle with a light in its tummy."
+  ],
+  [
+   "ff_mix",
+   "gubbu",
+   "Inside, some special stuff meets oxygen from the air, and that makes light!"
+  ],
+  [
+   "ff_cool",
+   "gubbu",
+   "A bulb can get hot, but a firefly's light stays cool."
+  ],
+  [
+   "ff_talk",
+   "gubbu",
+   "Fireflies blink to talk to each other. Blink, blink! I am here!"
+  ],
+  [
+   "ff_care",
+   "gubbu",
+   "If you see a firefly, do not catch it. Just watch, and let it fly free."
+  ],
+  [
+   "end",
+   "none",
+   "Subscribe to Knowledge Balloons for more fun facts!"
+  ]
+ ]
+}

@@ -1,0 +1,57 @@
+{
+ "lang": "en",
+ "voice": "en_US-hfc_female-medium",
+ "font": "/usr/share/fonts/truetype/noto/NotoSans-Bold.ttf",
+ "title": "Why do we get a New Year?",
+ "labels": {
+  "brand": "Knowledge Balloons",
+  "sub": "Subscribe!",
+  "days": "days",
+  "year": "2027",
+  "happy": "Happy New Year!",
+  "s1": "Summer",
+  "s2": "Rain",
+  "s3": "Winter",
+  "s4": "Spring"
+ },
+ "scenes": "stories/gubbu_year_firefly.py",
+ "lines": [
+  [
+   "ny_intro",
+   "gubbu",
+   "Hi friends! I am Gubbu. A new year is coming! But why do we get a new year?"
+  ],
+  [
+   "ny_orbit",
+   "gubbu",
+   "Our Earth is always travelling around the Sun."
+  ],
+  [
+   "ny_days",
+   "gubbu",
+   "One full trip takes about 365 days. That is one year!",
+   960,
+   "One full trip takes about three hundred and sixty five days. That is one year!"
+  ],
+  [
+   "ny_seasons",
+   "gubbu",
+   "On this long trip we get summer, rain, winter and spring."
+  ],
+  [
+   "ny_age",
+   "gubbu",
+   "When you turn one year older, you have gone around the Sun one more time!"
+  ],
+  [
+   "ny_party",
+   "gubbu",
+   "On the first of January, we start counting a new trip. Happy New Year, friends!"
+  ],
+  [
+   "end",
+   "none",
+   "Subscribe to Knowledge Balloons for more fun facts!"
+  ]
+ ]
+}
