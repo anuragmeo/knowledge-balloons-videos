@@ -1,0 +1,53 @@
+{
+ "speed": 1.05,
+ "lang": "en",
+ "voice": "en_US-hfc_female-medium",
+ "font": "/usr/share/fonts/truetype/noto/NotoSans-Bold.ttf",
+ "title": "Why does popcorn pop?",
+ "labels": {
+  "brand": "Knowledge Balloons",
+  "sub": "Subscribe!",
+  "water": "Tiny drop of water",
+  "steam": "Steam",
+  "pop": "POP!",
+  "shell": "Hard shell"
+ },
+ "scenes": "stories/gubbu_popcorn_ears.py",
+ "lines": [
+  [
+   "pop_intro",
+   "gubbu",
+   "Hi friends! I am Gubbu. Why does popcorn go pop, pop, pop?"
+  ],
+  [
+   "pop_kernel",
+   "gubbu",
+   "Every corn kernel has a tiny drop of water hiding inside."
+  ],
+  [
+   "pop_steam",
+   "gubbu",
+   "When it gets hot, the water turns into steam, and the steam pushes hard!"
+  ],
+  [
+   "pop_burst",
+   "gubbu",
+   "The hard shell cannot hold it any more, and then... pop! It bursts open!"
+  ],
+  [
+   "pop_fluff",
+   "gubbu",
+   "The soft part inside puffs up, like a fluffy white cloud."
+  ],
+  [
+   "pop_safe",
+   "gubbu",
+   "Always make popcorn with a grown-up, and share it with your friends!"
+  ],
+  [
+   "end",
+   "none",
+   "Subscribe to Knowledge Balloons for more fun facts!"
+  ]
+ ]
+}

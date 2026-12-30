@@ -67,3 +67,10 @@ One line per video, so daily runs don't repeat a story or a Short topic.
 - Short (en): Why do we get a New Year? - videos/2026-12-29/short-new-year-en.mp4
 - Short (hi): जुगनू क्यों चमकते हैं? (why fireflies glow) - videos/2026-12-29/short-firefly-hi.mp4
 - Short (en): Why do fireflies glow? - videos/2026-12-29/short-firefly-en.mp4
+
+## 2026-12-30
+- Story (Akbar-Birbal): बीरबल और कौवों की गिनती (Birbal and the Crows) - videos/2026-12-30/birbal-kauve-hi.mp4
+- Short (hi): पॉपकॉर्न फूटता क्यों है? (why popcorn pops) - videos/2026-12-30/short-popcorn-hi.mp4
+- Short (en): Why does popcorn pop? - videos/2026-12-30/short-popcorn-en.mp4
+- Short (hi): हाथी के कान इतने बड़े क्यों? (why elephants have big ears) - videos/2026-12-30/short-elephant-ears-hi.mp4
+- Short (en): Why do elephants have such big ears? - videos/2026-12-30/short-elephant-ears-en.mp4

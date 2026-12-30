@@ -1,0 +1,55 @@
+{
+ "speed": 1.05,
+ "lang": "en",
+ "voice": "en_US-hfc_female-medium",
+ "font": "/usr/share/fonts/truetype/noto/NotoSans-Bold.ttf",
+ "title": "Why do elephants have such big ears?",
+ "labels": {
+  "brand": "Knowledge Balloons",
+  "sub": "Subscribe!",
+  "hot": "So hot!",
+  "warm": "Warm blood",
+  "cool": "Cool blood",
+  "ahh": "Ahh, so cool!",
+  "africa": "African",
+  "asia": "Asian"
+ },
+ "scenes": "stories/gubbu_popcorn_ears.py",
+ "lines": [
+  [
+   "ear_intro",
+   "gubbu",
+   "Hi friends! I am Gubbu. Why do elephants have such big ears?"
+  ],
+  [
+   "ear_hot",
+   "gubbu",
+   "Elephants are huge, and they live in hot places. They get very warm!"
+  ],
+  [
+   "ear_blood",
+   "gubbu",
+   "Their thin ears are full of tiny tubes, and warm blood flows through them."
+  ],
+  [
+   "ear_flap",
+   "gubbu",
+   "Flap, flap! The ears work like fans. They cool the blood, and that cools the elephant."
+  ],
+  [
+   "ear_hear",
+   "gubbu",
+   "Big ears also help them hear their friends from far away."
+  ],
+  [
+   "ear_big",
+   "gubbu",
+   "African elephants have the biggest ears of all. Asian elephants have smaller ones!"
+  ],
+  [
+   "end",
+   "none",
+   "Subscribe to Knowledge Balloons for more fun facts!"
+  ]
+ ]
+}
