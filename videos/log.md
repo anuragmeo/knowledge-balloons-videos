@@ -74,3 +74,10 @@ One line per video, so daily runs don't repeat a story or a Short topic.
 - Short (en): Why does popcorn pop? - videos/2026-12-30/short-popcorn-en.mp4
 - Short (hi): हाथी के कान इतने बड़े क्यों? (why elephants have big ears) - videos/2026-12-30/short-elephant-ears-hi.mp4
 - Short (en): Why do elephants have such big ears? - videos/2026-12-30/short-elephant-ears-en.mp4
+
+## 2026-12-31
+- Story (Panchatantra): बातूनी कछुआ और दो हंस (The Chatty Tortoise and the Two Swans) - videos/2026-12-31/kachhua-hans-hi.mp4
+- Short (hi): आतिशबाज़ी में रंग कहाँ से आते हैं? (how fireworks get their colours) - videos/2026-12-31/short-fireworks-hi.mp4
+- Short (en): How do fireworks get their colors? - videos/2026-12-31/short-fireworks-en.mp4
+- Short (hi): बत्तख गीली क्यों नहीं होती? (why ducks stay dry) - videos/2026-12-31/short-ducks-hi.mp4
+- Short (en): Why don't ducks get wet? - videos/2026-12-31/short-ducks-en.mp4

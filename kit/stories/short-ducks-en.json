@@ -1,0 +1,53 @@
+{
+ "speed": 1.05,
+ "lang": "en",
+ "voice": "en_US-hfc_female-medium",
+ "font": "/usr/share/fonts/truetype/noto/NotoSans-Bold.ttf",
+ "title": "Why don't ducks get wet?",
+ "labels": {
+  "brand": "Knowledge Balloons",
+  "sub": "Subscribe!",
+  "oil": "Oil",
+  "water": "Water",
+  "zip": "Zipped like a zipper",
+  "down": "Fluffy down"
+ },
+ "scenes": "stories/gubbu_fireworks_ducks.py",
+ "lines": [
+  [
+   "dk_intro",
+   "gubbu",
+   "Hi friends! I am Gubbu. Ducks swim all day, so why don't they get soaked?"
+  ],
+  [
+   "dk_oil",
+   "gubbu",
+   "Ducks make a special oil, near their tail."
+  ],
+  [
+   "dk_preen",
+   "gubbu",
+   "With their beak, they spread that oil all over their feathers."
+  ],
+  [
+   "dk_roll",
+   "gubbu",
+   "Oil and water do not mix, so the drops just roll right off!"
+  ],
+  [
+   "dk_zip",
+   "gubbu",
+   "Their feathers also hook together, like a zipper, and keep the water out."
+  ],
+  [
+   "dk_down",
+   "gubbu",
+   "Under them, fluffy down stays dry, and keeps the duck warm like a jacket!"
+  ],
+  [
+   "end",
+   "none",
+   "Subscribe to Knowledge Balloons for more fun facts!"
+  ]
+ ]
+}

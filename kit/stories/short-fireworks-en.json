@@ -1,0 +1,59 @@
+{
+ "speed": 1.05,
+ "lang": "en",
+ "voice": "en_US-hfc_female-medium",
+ "font": "/usr/share/fonts/truetype/noto/NotoSans-Bold.ttf",
+ "title": "How do fireworks get their colors?",
+ "labels": {
+  "brand": "Knowledge Balloons",
+  "sub": "Subscribe!",
+  "stars": "Tiny \"stars\"",
+  "hot": "Hot!",
+  "red": "Red",
+  "yellow": "Yellow",
+  "green": "Green",
+  "blue": "Blue",
+  "light": "Light",
+  "sound": "Sound",
+  "boom": "BOOM!",
+  "ny": "Happy New Year!"
+ },
+ "scenes": "stories/gubbu_fireworks_ducks.py",
+ "lines": [
+  [
+   "fw_intro",
+   "gubbu",
+   "Hi friends! I am Gubbu. How do fireworks get so many colors?"
+  ],
+  [
+   "fw_shell",
+   "gubbu",
+   "Inside each firework are little balls called stars. They hold tiny bits of metal salts."
+  ],
+  [
+   "fw_hot",
+   "gubbu",
+   "When they get very hot, each metal glows in its own special color!"
+  ],
+  [
+   "fw_colours",
+   "gubbu",
+   "Strontium glows red, sodium yellow, barium green, and copper blue!"
+  ],
+  [
+   "fw_boom",
+   "gubbu",
+   "You see the light first and hear the boom later, because light is much faster than sound!"
+  ],
+  [
+   "fw_safe",
+   "gubbu",
+   "Always watch fireworks from far away, with a grown-up. Happy New Year!"
+  ],
+  [
+   "end",
+   "none",
+   "Subscribe to Knowledge Balloons for more fun facts!"
+  ]
+ ]
+}
