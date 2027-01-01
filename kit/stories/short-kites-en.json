@@ -1,0 +1,53 @@
+{
+ "speed": 1.05,
+ "lang": "en",
+ "voice": "en_US-hfc_female-medium",
+ "font": "/usr/share/fonts/truetype/noto/NotoSans-Bold.ttf",
+ "title": "How do kites fly?",
+ "labels": {
+  "brand": "Knowledge Balloons",
+  "sub": "Subscribe!",
+  "wind": "Wind",
+  "up": "Up!",
+  "string": "String",
+  "tail": "Tail"
+ },
+ "scenes": "stories/gubbu_kite_penguin.py",
+ "lines": [
+  [
+   "kt_intro",
+   "gubbu",
+   "Hi friends! I am Gubbu. A kite has no wings to flap, so how does it fly?"
+  ],
+  [
+   "kt_wind",
+   "gubbu",
+   "Wind is moving air, and it pushes on the kite."
+  ],
+  [
+   "kt_tilt",
+   "gubbu",
+   "The tilted kite turns the wind down, and the wind pushes the kite up!"
+  ],
+  [
+   "kt_string",
+   "gubbu",
+   "The string holds the kite, so it stays tilted in the wind."
+  ],
+  [
+   "kt_tail",
+   "gubbu",
+   "A long tail keeps it steady, so it doesn't spin around."
+  ],
+  [
+   "kt_safe",
+   "gubbu",
+   "Fly kites in an open field, with a grown-up, far away from electric wires!"
+  ],
+  [
+   "end",
+   "none",
+   "Subscribe to Knowledge Balloons for more fun facts!"
+  ]
+ ]
+}

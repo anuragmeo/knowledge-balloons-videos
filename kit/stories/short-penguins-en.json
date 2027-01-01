@@ -1,0 +1,54 @@
+{
+ "speed": 1.05,
+ "lang": "en",
+ "voice": "en_US-hfc_female-medium",
+ "font": "/usr/share/fonts/truetype/noto/NotoSans-Bold.ttf",
+ "title": "Why don't penguins freeze?",
+ "labels": {
+  "brand": "Knowledge Balloons",
+  "sub": "Subscribe!",
+  "feathers": "Thick feathers",
+  "air": "Warm air",
+  "fat": "Layer of fat",
+  "cold": "Cold outside",
+  "warm": "Warm middle!"
+ },
+ "scenes": "stories/gubbu_kite_penguin.py",
+ "lines": [
+  [
+   "pg_intro",
+   "gubbu",
+   "Hi friends! I am Gubbu. Why don't penguins freeze in the icy snow?"
+  ],
+  [
+   "pg_feather",
+   "gubbu",
+   "Their small feathers are packed tightly together, like a thick jacket."
+  ],
+  [
+   "pg_air",
+   "gubbu",
+   "Under the feathers, a layer of warm air stays trapped."
+  ],
+  [
+   "pg_fat",
+   "gubbu",
+   "Under the skin, a thick layer of fat works like a cozy blanket."
+  ],
+  [
+   "pg_huddle",
+   "gubbu",
+   "Emperor penguins also stand close together, in one big huddle."
+  ],
+  [
+   "pg_turn",
+   "gubbu",
+   "And they take turns, so everyone gets time in the warm middle!"
+  ],
+  [
+   "end",
+   "none",
+   "Subscribe to Knowledge Balloons for more fun facts!"
+  ]
+ ]
+}

@@ -81,3 +81,10 @@ One line per video, so daily runs don't repeat a story or a Short topic.
 - Short (en): How do fireworks get their colors? - videos/2026-12-31/short-fireworks-en.mp4
 - Short (hi): बत्तख गीली क्यों नहीं होती? (why ducks stay dry) - videos/2026-12-31/short-ducks-hi.mp4
 - Short (en): Why don't ducks get wet? - videos/2026-12-31/short-ducks-en.mp4
+
+## 2027-01-01
+- Story (Tenali Raman): तेनालीराम और तीन गुड़ियाँ (Tenali Raman and the Three Dolls) - videos/2027-01-01/tenali-gudiya-hi.mp4
+- Short (hi): पतंग कैसे उड़ती है? (how kites fly) - videos/2027-01-01/short-kites-hi.mp4
+- Short (en): How do kites fly? - videos/2027-01-01/short-kites-en.mp4
+- Short (hi): पेंगुइन को ठंड क्यों नहीं लगती? (why penguins stay warm) - videos/2027-01-01/short-penguins-hi.mp4
+- Short (en): Why don't penguins freeze? - videos/2027-01-01/short-penguins-en.mp4
