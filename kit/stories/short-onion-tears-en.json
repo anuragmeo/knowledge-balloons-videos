@@ -1,0 +1,56 @@
+{
+ "speed": 1.05,
+ "lang": "en",
+ "voice": "en_US-hfc_female-medium",
+ "font": "/usr/share/fonts/truetype/noto/NotoSans-Bold.ttf",
+ "title": "Why do onions make us cry?",
+ "labels": {
+  "brand": "Knowledge Balloons",
+  "sub": "Subscribe!",
+  "near": "Near",
+  "far": "Far",
+  "dist": "About 400,000 km",
+  "cells": "Cells",
+  "gas": "Gas",
+  "tears": "Tears",
+  "cold": "Cold onion"
+ },
+ "scenes": "stories/gubbu_moon_onion.py",
+ "lines": [
+  [
+   "on_intro",
+   "gubbu",
+   "Hi friends! I am Gubbu. Why do onions make us cry?"
+  ],
+  [
+   "on_cells",
+   "gubbu",
+   "An onion is made of tiny cells. Cutting it breaks them open."
+  ],
+  [
+   "on_gas",
+   "gubbu",
+   "Then a stinging gas is made, and it floats up into the air."
+  ],
+  [
+   "on_eye",
+   "gubbu",
+   "When the gas reaches our eyes, they start to sting."
+  ],
+  [
+   "on_tears",
+   "gubbu",
+   "So our eyes make tears, to wash the gas away!"
+  ],
+  [
+   "on_cold",
+   "gubbu",
+   "A cold onion makes less gas. But cutting is a job for grown-ups!"
+  ],
+  [
+   "end",
+   "none",
+   "Subscribe to Knowledge Balloons for more fun facts!"
+  ]
+ ]
+}

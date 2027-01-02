@@ -1,0 +1,56 @@
+{
+ "speed": 1.05,
+ "lang": "en",
+ "voice": "en_US-hfc_female-medium",
+ "font": "/usr/share/fonts/truetype/noto/NotoSans-Bold.ttf",
+ "title": "Why does the Moon follow us?",
+ "labels": {
+  "brand": "Knowledge Balloons",
+  "sub": "Subscribe!",
+  "near": "Near",
+  "far": "Far",
+  "dist": "About 400,000 km",
+  "cells": "Cells",
+  "gas": "Gas",
+  "tears": "Tears",
+  "cold": "Cold onion"
+ },
+ "scenes": "stories/gubbu_moon_onion.py",
+ "lines": [
+  [
+   "mn_intro",
+   "gubbu",
+   "Hi friends! I am Gubbu. Why does the Moon seem to follow us?"
+  ],
+  [
+   "mn_near",
+   "gubbu",
+   "Look out of a moving car! Trees close to us rush past."
+  ],
+  [
+   "mn_far",
+   "gubbu",
+   "But mountains far away move past very slowly."
+  ],
+  [
+   "mn_moon",
+   "gubbu",
+   "And the Moon? It is almost four hundred thousand kilometers away!"
+  ],
+  [
+   "mn_same",
+   "gubbu",
+   "So even when we move, we still see it in the same direction."
+  ],
+  [
+   "mn_trick",
+   "gubbu",
+   "That is why it feels like the Moon is coming along with us!"
+  ],
+  [
+   "end",
+   "none",
+   "Subscribe to Knowledge Balloons for more fun facts!"
+  ]
+ ]
+}

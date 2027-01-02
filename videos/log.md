@@ -88,3 +88,10 @@ One line per video, so daily runs don't repeat a story or a Short topic.
 - Short (en): How do kites fly? - videos/2027-01-01/short-kites-en.mp4
 - Short (hi): पेंगुइन को ठंड क्यों नहीं लगती? (why penguins stay warm) - videos/2027-01-01/short-penguins-hi.mp4
 - Short (en): Why don't penguins freeze? - videos/2027-01-01/short-penguins-en.mp4
+
+## 2027-01-02
+- Story (Jataka): बंदर बने माली (The Monkeys and the Gardener) - videos/2027-01-02/bandar-mali-hi.mp4
+- Short (hi): चाँद हमारे साथ क्यों चलता है? (why the Moon seems to follow us) - videos/2027-01-02/short-moon-follows-hi.mp4
+- Short (en): Why does the Moon follow us? - videos/2027-01-02/short-moon-follows-en.mp4
+- Short (hi): प्याज़ काटने पर आँसू क्यों आते हैं? (why onions make us cry) - videos/2027-01-02/short-onion-tears-hi.mp4
+- Short (en): Why do onions make us cry? - videos/2027-01-02/short-onion-tears-en.mp4
